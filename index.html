@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesona Budaya Cirebon</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">Pesona Cirebon</div>
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#sejarah">Sejarah</a></li>
+      <li><a href="#seni">Seni & Tari</a></li>
+      <li><a href="#kuliner">Kuliner</a></li>
+      <li><a href="#adat">Adat</a></li>
+      <li><a href="#tokoh">Tokoh</a></li>
+      <li><a href="#wisata">Wisata</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- Hero Slider -->
+<section id="home" class="hero-slider">
+  <div class="slides">
+    <div class="slide active" style="background-image:url('kraton.jpg');">
+      <div class="caption">Keraton Kasepuhan</div>
+    </div>
+    <div class="slide" style="background-image:url('tari.jpg');">
+      <div class="caption">Tari Topeng Cirebon</div>
+    </div>
+    <div class="slide" style="background-image:url('batik.jpg');">
+      <div class="caption">Batik Cirebon - Mega Mendung</div>
+    </div>
+  </div>
+  <div class="slide-controls">
+    <span class="prev">&#10094;</span>
+    <span class="next">&#10095;</span>
+  </div>
+</section>
+
+<section id="budaya-hari-ini">
+  <button id="showPopup">Budaya Hari Ini</button>
+</section>
+
+<!-- Sejarah -->
+<section id="sejarah" class="section-img" style="background-image: url('animasikeraton.jpg');">
+  <div class="overlay">
+    <h2>Sejarah Cirebon</h2>
+    <p>Didirikan pada abad ke-15, Kerajaan Cirebon menjadi pusat perdagangan dan budaya.</p>
+    <button class="btn-popup" data-title="sejarah singkat" data-content="Cirebon didirikan pada abad ke-15 sebagai sebuah kerajaan pesisir yang strategis. Kota ini berkembang pesat karena letaknya yang dekat dengan jalur perdagangan laut Jawa, menjadikannya pusat pertukaran barang, budaya, dan ide. Kerajaan Cirebon juga dikenal sebagai pusat penyebaran Islam di wilayah Jawa Barat, sekaligus memadukan pengaruh budaya Sunda, Jawa, dan Cina yang masih terlihat hingga kini. Selain itu, Cirebon memiliki dua keraton utama, yaitu Keraton Kasepuhan dan Keraton Kanoman, yang menjadi saksi sejarah kejayaan kerajaan ini. Kota ini juga terkenal dengan kesenian tradisionalnya, seperti tari Topeng dan batik Megamendung, serta kuliner khas yang mencerminkan keragaman budayanya. Gua Sunyaragi, sebuah taman dan gua bersejarah, menjadi salah satu bukti arsitektur dan budaya unik yang berkembang sejak masa kerajaan. Dengan semua kekayaan sejarah dan budayanya, Cirebon tetap menjadi simbol penting peradaban pesisir utara Jawa.">Lihat Detail</button>
+  </div>
+</section>
+
+<!-- Seni & Tari -->
+<section id="seni" class="section-img" style="background-image: url('tari.jpg');">
+  <div class="overlay">
+    <h2>Seni & Tari</h2>
+    <p>Pilih salah satu seni atau tari untuk melihat detail:</p>
+    <div class="tari-options">
+      <button class="btn-tari" data-title="Tari Topeng" data-img="topeng.jpg" data-desc="Tari Topeng Cirebon menceritakan kisah legenda dan sejarah kota Tari Topeng Cirebon menggunakan berbagai topeng untuk mewakili karakter dalam cerita. Beberapa jenisnya antara lain Panji, dengan wajah halus melambangkan pangeran tampan; Rumyang, ekspresif dan cerah, melambangkan kebahagiaan; Togog, wajah tua dan bijaksana; Samba, wajah galak untuk tokoh antagonis; serta Klana, ekspresi menyeramkan untuk raksasa atau tokoh jahat. Setiap topeng dipadukan dengan gerakan tari khas, membuat cerita yang dibawakan menjadi hidup dan ekspresif.">Tari Topeng</button>
+      <button class="btn-tari" data-title="Tari Cirebon sintren" data-img="sintren2.jpg" data-desc="intren adalah seni pertunjukan tradisional Cirebon yang menggabungkan tari, musik, dan unsur mistis. Pertunjukan ini biasanya menampilkan seorang penari wanita yang disebut Sintren, yang menari diiringi musik tradisional seperti kendang, gong, dan saron, kadang tampak seperti “kerasukan” atau terhipnotis. Sintren berfungsi sebagai hiburan sekaligus sarana ritual atau spiritual dalam masyarakat Cirebon..">Tari Cirebon Lain</button>
+      <button class="btn-tari" data-title="Gamelan Cirebon" data-img="gamelan.jpg" data-desc="Gamelan Cirebon adalah musik tradisional khas Cirebon yang memiliki ciri unik dibanding gamelan Jawa lainnya. Gamelan ini biasanya terdiri dari berbagai instrumen seperti saron, bonang, kendang, gong, dan rebab, dengan tuning nada pelog dan slendro. Ciri khasnya adalah suara yang lebih lembut, mengalun, dan melodi yang fleksibel, sehingga cocok untuk mengiringi tari Topeng, wayang, atau pertunjukan Sintren. Gamelan Cirebon juga sering menampilkan perpaduan antara irama tradisional dan improvisasi, mencerminkan keragaman budaya kota pesisir ini.">Gamelan</button>
+    </div>
+  </div>
+</section>
+
+<!-- Kuliner -->
+<section id="kuliner" class="section-img" style="background-image: url('kk.jpg');">
+  <div class="overlay">
+    <h2>Kuliner Khas Cirebon</h2>
+    <p>Pilih salah satu kuliner untuk melihat detail dan gambar:</p>
+    <div class="kuliner-options">
+      <button class="btn-kuliner" data-title="Empal Gentong" data-img="empal.jpg" data-desc="mpal Gentong adalah salah satu kuliner khas Cirebon yang terkenal. Hidangan ini berupa daging sapi atau jeroan yang dimasak dalam kuah santan berbumbu rempah khas, dimasak menggunakan gentong (periuk tanah liat) sehingga menghasilkan aroma dan rasa yang khas. Kuahnya kental, gurih, dan kaya rempah, biasanya disajikan dengan nasi putih, sambal, dan potongan jeruk nipis untuk menambah kesegaran. Empal Gentong mencerminkan kekayaan rasa kuliner Cirebon yang unik dan telah menjadi ikon kuliner kota ini.">Empal Gentong</button>
+      <button class="btn-kuliner" data-title="Tahu Gejrot" data-img="tahu.jpg" data-desc="Tahu Gejrot adalah camilan khas Cirebon yang terbuat dari tahu goreng yang dipotong kecil-kecil dan disiram dengan kuah pedas manis berbahan gula merah, bawang merah, dan cabai. Rasanya unik karena perpaduan manis, pedas, dan segar, sehingga menjadi favorit sebagai lauk ringan atau cemilan sore.">Tahu Gejrot</button>
+      <button class="btn-kuliner" data-title="Mie Koclok" data-img="mie.jpg" data-desc="Mie Koclok adalah hidangan mie khas Cirebon yang disajikan dengan kuah kental berbasis ayam dan santan, dilengkapi suwiran ayam, tauge, daun bawang, dan telur rebus. Kuahnya yang gurih dan creamy membuat Mie Koclok menjadi sajian hangat yang nikmat dinikmati kapan saja, terutama saat cuaca dingin.">Mie Koclok</button>
+      <button class="btn-kuliner" data-title="Nasi Lengko" data-img="nasi.jpg" data-desc="Nasi Lengko merupakan makanan tradisional yang sehat dari Cirebon. Nasi putih disajikan dengan irisan tempe, tahu goreng, tauge, mentimun, dan daun kucai, kemudian disiram dengan saus kacang yang gurih. Hidangan ini tidak hanya segar dan bergizi, tetapi juga mencerminkan kesederhanaan kuliner khas Cirebon.">Nasi Lengko</button>
+      <button class="btn-kuliner" data-title="Docang" data-img="docang.jpg" data-desc="Docang adalah kuliner tradisional Cirebon berupa lontong yang disajikan dengan kuah sayur, irisan tempe, tauge, daun singkong, dan sambal oncom. Rasanya gurih, pedas, dan kaya rempah, sehingga menjadi pilihan sarapan favorit yang menggambarkan cita rasa autentik masyarakat Cirebon.">Docang</button>
+    </div>
+  </div>
+</section>
+
+<!-- Adat -->
+<section id="adat" class="section-img" style="background-image: url('kartuncrb.jpg');">
+  <div class="overlay">
+    <h2>Adat & Tradisi</h2>
+    <p>Di Cirebon, ada beberapa tradisi yang sudah terkenal dan selalu dinantikan warga. Pernikahan tradisional Keraton Cirebon biasanya diawali dengan prosesi Siraman atau mandi bunga untuk menyucikan pengantin, lalu Sungkeman sebagai tanda hormat kepada orang tua, dengan pengantin memakai pakaian bernuansa emas khas keraton. Setiap tahun, warga juga merayakan Sekaten, peringatan kelahiran Nabi Muhammad SAW, lengkap dengan Gamelan Sekaten, pasar rakyat, dan pertunjukan seni tradisional yang meriah. Selain itu, ada Grebeg Keraton, tradisi arak-arakan gunungan dari keraton ke masyarakat sebagai simbol kemakmuran dan keberkahan. Tradisi-tradisi ini bukan hanya hiburan, tapi juga bagian penting dari identitas dan budaya warga Cirebon.</p>
+  </div>
+</section>
+
+<!-- Tokoh -->
+<section id="tokoh" class="section-img" style="background-image: url('wali.jpg');">
+  <div class="overlay">
+    <h2>Tokoh terkenal</h2>
+    <p>Sunan Gunung Sati</p>
+    <button class="btn-popup" data-title="Sunan Gunung Jati" data-content="Sunan Gunung Jati adalah salah satu tokoh paling berpengaruh dalam sejarah Cirebon dan termasuk anggota Wali Songo, sembilan wali yang terkenal sebagai penyebar Islam di Jawa. Ia lahir dengan nama Syarif Hidayatullah dan dikenal karena perannya dalam mendirikan Keraton Cirebon pada abad ke-15. Selain sebagai pemimpin politik dan spiritual, Sunan Gunung Jati berperan besar dalam menyebarkan agama Islam di wilayah Jawa Barat, khususnya di pesisir utara, melalui pendekatan yang damai dan kultural. Ia juga mendorong perkembangan seni, budaya, dan pendidikan di Cirebon, termasuk pertumbuhan kesenian tradisional seperti Tari Topeng dan gamelan. Sunan Gunung Jati dihormati bukan hanya sebagai ulama, tetapi juga sebagai tokoh yang menjembatani budaya lokal dengan ajaran Islam, sehingga pengaruhnya masih terasa dalam kehidupan masyarakat Cirebon hingga saat ini.">Info</button>
+  </div>
+</section>
+
+<!-- Wisata Budaya -->
+<section id="wisata" class="section-img" style="background-image: url('jj.jpg');">
+  <div class="overlay">
+    <h2>Wisata Budaya Cirebon</h2>
+    <p>Pilih salah satu lokasi wisata budaya untuk melihat detail dan gambar:</p>
+    <div class="wisata-options">
+      <button class="btn-wisata" data-title="Keraton Kasepuhan" data-img="kasepuhan.jpg" data-desc="Keraton Kasepuhan adalah salah satu keraton tertua dan paling terkenal di Cirebon. Dibangun pada abad ke-16, keraton ini menjadi pusat pemerintahan dan budaya Kesultanan Cirebon. Bangunannya memadukan arsitektur Jawa, Islam, dan Eropa, dengan halaman luas, bangunan bersejarah, serta koleksi pusaka dan perabot antik. Keraton Kasepuhan juga sering menjadi lokasi upacara adat dan pertunjukan seni tradisional, sehingga menjadi simbol penting sejarah dan kebudayaan Cirebon.">Keraton Kasepuhan</button>
+      <button class="btn-wisata" data-title="Masjid Agung Sang Cipta Rasa" data-img="demak.jpg" data-desc="Masjid Agung Sang Cipta Rasa adalah salah satu masjid tertua di Cirebon, dibangun pada abad ke-15. Masjid ini terkenal dengan arsitekturnya yang memadukan gaya Jawa, Cina, dan Islam, terlihat dari atap bertingkat, ornamen ukiran, dan menara yang unik. Masjid ini tidak hanya menjadi tempat ibadah, tetapi juga menjadi pusat kegiatan keagamaan, pendidikan, dan budaya masyarakat Cirebon.">Masjid Agung Sang Cipta Rasa</button>
+      <button class="btn-wisata" data-title="Gua Sunyaragi" data-img="gua.jpg" data-desc="Gua Sunyaragi adalah taman dan gua bersejarah yang dibangun pada abad ke-18 di Cirebon. Tempat ini awalnya digunakan sebagai tempat meditasi dan rekreasi bagi keluarga keraton. Arsitekturnya unik karena memadukan batu karang, ornamen Hindu-Buddha, dan Islam, serta berbagai lorong dan ruang yang artistik. Gua Sunyaragi kini menjadi salah satu objek wisata budaya paling populer di Cirebon, sering dijadikan lokasi foto, pertunjukan seni, dan edukasi sejarah.">Gua Sunyaragi</button>
+    </div>
+  </div>
+</section>
+
+<!-- Popup Tari -->
+<div id="tari-popup" class="popup">
+  <div class="popup-content">
+    <span class="close">&times;</span>
+    <h3 id="tari-title"></h3>
+    <img id="tari-img" src="" alt="">
+    <p id="tari-desc"></p>
+  </div>
+</div>
+
+<!-- Popup Kuliner -->
+<div id="kuliner-popup" class="popup">
+  <div class="popup-content">
+    <span class="close">&times;</span>
+    <h3 id="kuliner-title"></h3>
+    <img id="kuliner-img" src="" alt="">
+    <p id="kuliner-desc"></p>
+  </div>
+</div>
+
+<!-- Popup Wisata -->
+<div id="wisata-popup" class="popup">
+  <div class="popup-content">
+    <span class="close">&times;</span>
+    <h3 id="wisata-title"></h3>
+    <img id="wisata-img" src="" alt="">
+    <p id="wisata-desc"></p>
+  </div>
+</div>
+
+<!-- Popup Budaya Hari Ini & Sejarah/Info -->
+<div id="popup" class="popup">
+  <div class="popup-content">
+    <span class="close">&times;</span>
+    <h3 id="popup-title"></h3>
+    <p id="popup-text"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

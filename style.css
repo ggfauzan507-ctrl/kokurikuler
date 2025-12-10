@@ -1,0 +1,48 @@
+/* === Reset & Global === */
+* { margin:0; padding:0; box-sizing:border-box; font-family:'Poppins',sans-serif; }
+body { background:url('images/batik_cirebon_bg.png') repeat; color:#333; overflow-x:hidden; }
+body::after { content:''; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(255,255,255,0.85); z-index:-1; }
+
+/* === Header === */
+header { display:flex; justify-content:space-between; align-items:center; padding:15px 30px; background-color:#004080; color:#fff; position:sticky; top:0; z-index:1000; }
+header .logo { font-size:1.8rem; font-weight:bold; }
+header nav ul { list-style:none; display:flex; gap:20px; }
+header nav ul li a { color:#fff; text-decoration:none; font-weight:500; }
+header nav ul li a:hover { text-decoration:underline; }
+
+/* === Hero Slider === */
+.hero-slider { position:relative; height:450px; overflow:hidden; border-radius:12px; margin:20px; }
+.slides .slide { position:absolute; width:100%; height:100%; background-size:cover; background-position:center; opacity:0; transition:opacity 1s ease-in-out; border-radius:12px; }
+.slides .slide.active { opacity:1; }
+.caption { position:absolute; bottom:25px; left:30px; color:#fff; font-size:2rem; font-weight:bold; text-shadow:3px 3px 5px rgba(0,0,0,0.7); }
+.slide-controls { position:absolute; width:100%; top:50%; display:flex; justify-content:space-between; padding:0 20px; transform:translateY(-50%); font-size:2rem; color:#fff; cursor:pointer; }
+
+/* === Section Full-Width === */
+.section-img { position:relative; background-size:cover; background-position:center; height:450px; display:flex; align-items:center; justify-content:center; margin:20px 0; border-radius:12px; overflow:hidden; transition: transform 0.5s; }
+.section-img:hover { transform:scale(1.02); }
+.section-img .overlay { background:rgba(0,0,0,0.45); color:#fff; padding:30px; border-radius:12px; text-align:center; }
+.section-img h2 { font-size:2.2rem; margin-bottom:15px; }
+.section-img p { font-size:1.1rem; margin-bottom:20px; }
+.section-img button { background:#FFB800; color:#004080; padding:10px 20px; border:none; border-radius:10px; cursor:pointer; font-weight:bold; transition:0.3s; }
+.section-img button:hover { background:#FFA500; transform:scale(1.05); }
+
+/* === Budaya Hari Ini Button === */
+#budaya-hari-ini { text-align:center; margin:30px 0; }
+#budaya-hari-ini button { background:#FFB800; color:#004080; padding:12px 25px; border:none; border-radius:12px; cursor:pointer; font-weight:bold; font-size:1rem; transition:0.3s; }
+#budaya-hari-ini button:hover { background:#FFA500; transform:scale(1.05); }
+
+/* === Popup === */
+.popup { display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.7); justify-content:center; align-items:center; z-index:2000; }
+.popup-content { opacity:0; transform:scale(0.8); transition:all 0.3s ease-in-out; background:#fff; padding:30px; border-radius:12px; max-width:550px; text-align:center; position:relative; }
+.popup.show .popup-content { opacity:1; transform:scale(1); }
+.popup-content .close { position:absolute; top:10px; right:15px; font-size:1.5rem; cursor:pointer; }
+.popup-content img { width:100%; border-radius:12px; margin-bottom:15px; }
+
+/* === Options Buttons === */
+.tari-options, .kuliner-options, .wisata-options { display:flex; gap:15px; justify-content:center; flex-wrap:wrap; margin-top:15px; }
+.tari-options button, .kuliner-options button, .wisata-options button { background:#FFB800; color:#004080; border:none; padding:8px 15px; border-radius:8px; cursor:pointer; font-weight:bold; transition:0.3s; }
+.tari-options button:hover, .kuliner-options button:hover, .wisata-options button:hover { background:#FFA500; transform:scale(1.05); }
+
+/* === Background Batik Halus === */
+body::before { content:''; position:fixed; top:0; left:0; width:100%; height:100%; background:url('images/batik_cirebon_bg.png') repeat; opacity:0.05; z-index:-1; animation:moveBatik 80s linear infinite; }
+@keyframes moveBatik { 0%{background-position:0 0;} 100%{background-position:1200px 0;} }
